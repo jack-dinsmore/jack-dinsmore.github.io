@@ -163,6 +163,7 @@ data-aria-dark="Switch to auto color mode">
 </li>
 <li><a class="reference internal" href="#leakagelib.Fitter"><code class="docutils literal notranslate"><span class="pre">Fitter</span></code></a><ul>
 <li><a class="reference internal" href="#leakagelib.Fitter.display_sources"><code class="docutils literal notranslate">display_sources()</span></code></a></li>
+<li><a class="reference internal" href="#leakagelib.Fitter.display_spectrum"><code class="docutils literal notranslate">display_spectrum()</span></code></a></li>
 <li><a class="reference internal" href="#leakagelib.Fitter.fit"><code class="docutils literal notranslate">fit()</span></code></a></li>
 <li><a class="reference internal" href="#leakagelib.Fitter.fit_mcmc"><code class="docutils literal notranslate">fit_mcmc()</span></code></a></li>
 <li><a class="reference internal" href="#leakagelib.Fitter.log_prob"><code class="docutils literal notranslate">log_prob()</span></code></a></li>
@@ -972,6 +973,23 @@ Default is None, which uses the Dinsmore &amp; Romani 2023 PSFs.</p></li>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
 <dd class="field-even"><p>Returns the figure object if fig_name was None, otherwise returns None.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="leakagelib.Fitter.display_spectrum">
+<span class="sig-name descname"><span class="pre">display_spectrum</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">params</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pi_per_bin</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#leakagelib.Fitter.display_spectrum" title="Link to this definition">¶</a></dt>
+<dd><p>Plot the total spectrum and the best-fit model</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>params</strong> (<em>array-like</em><em>, </em><em>optional</em>) – Parameter array to plot. Default: the starting values</p></li>
+<li><p><strong>pi_per_bin</strong> (<em>int</em><em>, </em><em>optional</em>) – Number of PI intervals to be used per energy bin. Default: 3</p></li>
+</ul>
+</dd>
+<dt class="field-even">Return type<span class="colon">:</span></dt>
+<dd class="field-even"><p>The matplotlib Figure</p>
 </dd>
 </dl>
 </dd></dl>
